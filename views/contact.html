@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Introverter's</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+      <nav>
+        <div style="font-size: 24px; font-weight: bold; color: #bb86fc;">Introverter's</div>
+        <div>
+            <a href="/">Home</a>
+            <a href="/shop">Shop</a>
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
+            <a href="/cart">Cart 🛒</a>
+        </div>
+    </nav>
+    
+    <div class="container" style="max-width: 500px; margin: auto;">
+        <h1>Contact Us</h1>
+        <form action="/contact" method="POST">
+            <input type="text" name="name" placeholder="Your Name" style="width: 100%; padding: 10px; margin: 10px 0;" required>
+            <input type="email" name="email" placeholder="Your Email" style="width: 100%; padding: 10px; margin: 10px 0;" required>
+            <textarea name="message" placeholder="Message" style="width: 100%; padding: 10px; margin: 10px 0;" rows="5"></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </div>
+</body>
+</html>

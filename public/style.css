@@ -1,0 +1,161 @@
+/* Google Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    background-color: #0d1117; /* Dark Greyish Black */
+    color: #e6edf3;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+}
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');
+
+body {
+    font-family: 'Space+Mono', monospace; /* Coding style font */
+    letter-spacing: -0.5px;
+}
+
+/* Glassmorphism Navigation Bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: rgba(22, 27, 34, 0.8);
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid #bb86fc;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: #bb86fc;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 10px #bb86fc;
+}
+
+/* Product Cards */
+.container {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 15px;
+    padding: 15px;
+    width: 280px;
+    transition: all 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-15px);
+    border-color: #bb86fc;
+    box-shadow: 0 10px 30px rgba(187, 134, 252, 0.2);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.btn {
+    background: linear-gradient(45deg, #bb86fc, #9965f4);
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    filter: brightness(1.2);
+    box-shadow: 0 0 15px #bb86fc;
+}
+
+/* --- RESPONSIVE DESIGN --- */
+
+/* Mobile Screens (Phones) */
+@media (max-width: 768px) {
+    
+    /* 1. Navigation ko seedha (Vertical) karna */
+    nav {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    nav div {
+        margin-top: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    /* 2. Hero Section (Home Page Text) */
+    header h1 {
+        font-size: 2.5rem !important; /* Mobile par heading choti */
+    }
+
+    header p {
+        font-size: 1.1rem !important;
+    }
+
+    /* 3. Product Grid (Cards ko 1 column mein lana) */
+    .product-grid {
+        display: grid;
+        grid-template-columns: 1fr; /* Mobile par 1 card aik line mein */
+        padding: 10px;
+    }
+
+    .card {
+        width: 100%; /* Card poori width le lega */
+        box-sizing: border-box;
+    }
+
+    /* 4. Newsletter Input */
+    form input {
+        width: 80% !important;
+        margin-bottom: 10px;
+    }
+
+    form button {
+        width: 85% !important;
+        margin-left: 0 !important;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Is se padding width se bahar nahi nikalti */
+}
+
+html, body {
+    overflow-x: hidden; /* Horizontal scrolling ko khatam karne ke liye */
+    width: 100%;
+}

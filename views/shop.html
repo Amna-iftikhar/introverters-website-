@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Introverter's</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <nav>
+        <div style="font-size: 24px; font-weight: bold; color: #bb86fc;">Introverter's</div>
+        <div>
+            <a href="/">Home</a>
+            <a href="/shop">Shop</a>
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
+            <a href="/cart">Cart 🛒</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 style="color: #bb86fc; font-size: 3rem;">Our Latest Collection</h1>
+        <p style="margin-bottom: 50px; color: #8b949e;">Unique designs for the coding soul.</p>
+        
+        <div class="product-grid">
+            
+            <div class="card">
+                <img src="/images/shirt1.jpg" alt="Debug Mode Shirt">
+                <h3>"Debug Mode On"</h3>
+                <p>Price: <span style="color: #bb86fc; font-weight: bold;">$24.99</span></p>
+                <button class="btn">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="/images/shirt2.jpg" alt="Eat Sleep Code Shirt">
+                <h3>"Eat. Sleep. Code."</h3>
+                <p>Price: <span style="color: #bb86fc; font-weight: bold;">$21.50</span></p>
+                <button class="btn">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="/images/shirt3.jpg" alt="404 Error Shirt">
+                <h3>"404: Logic Not Found"</h3>
+                <p>Price: <span style="color: #bb86fc; font-weight: bold;">$19.99</span></p>
+                <button class="btn">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="/images/shirt4.jpg" alt="Binary Code Shirt">
+                <h3>"01010101" Binary</h3>
+                <p>Price: <span style="color: #bb86fc; font-weight: bold;">$26.00</span></p>
+                <button class="btn">Add to Cart</button>
+            </div>
+            
+            <div class="card">
+                <img src="/images/shirt5.jpg" alt="Coding Heartbeat Shirt">
+                <h3>"My Heart Beats in Code"</h3>
+                <p>Price: <span style="color: #bb86fc; font-weight: bold;">$23.75</span></p>
+                <button class="btn">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="/images/shirt6.jpg" alt="Ctrl Alt Del Shirt">
+                <h3>"Ctrl+Alt+Del"</h3>
+                <p>Price: <span style="color: #bb86fc; font-weight: bold;">$20.50</span></p>
+                <button class="btn">Add to Cart</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        const buttons = document.querySelectorAll('.btn');
+        buttons.forEach(button => {
+            button.addEventListener('click', () => {
+                alert('Shirt added to your virtual cart!');
+                // Yahan aap mazeed advanced logic add kar sakte hain,
+                // jaise ke cart icon par number badhana.
+            });
+        });
+    </script>
+
+</body>
+</html>
